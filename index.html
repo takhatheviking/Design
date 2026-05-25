@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Maya Chen — product designer & front-end developer." />
+  <title>Maya Chen · Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">MC</span>
+        <span class="brand-name">Maya Chen</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Product Designer &amp; Front-end Developer</p>
+        <h1 class="hero-title reveal" id="hero-title">
+          Hi, I'm Maya — I design <span class="grad-text">calm, useful</span> interfaces.
+        </h1>
+        <p class="hero-lead reveal">
+          I help teams turn messy ideas into clear, accessible products. Six years
+          across design systems, web apps, and the occasional weekend side project.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#work">View my work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <dl class="hero-stats reveal">
+          <div><dt>6+</dt><dd>Years experience</dd></div>
+          <div><dt>40+</dt><dd>Projects shipped</dd></div>
+          <div><dt>12</dt><dd>Happy teams</dd></div>
+        </dl>
+      </div>
+      <div class="hero-orb" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head reveal">
+        <span class="section-kicker">01 — About</span>
+        <h2 id="about-title">A bit about me</h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead reveal">
+          I started in graphic design, fell for the web, and never looked back.
+          These days I split my time between crafting design systems and writing
+          the front-end code that brings them to life.
+        </p>
+        <p class="reveal">
+          I care about the small things: a button that feels right, a form that
+          forgives mistakes, a page that loads fast on a train. I believe good
+          design is mostly about removing friction nobody notices until it's gone.
+        </p>
+        <p class="reveal">
+          Outside work you'll find me bouldering, over-roasting coffee, and
+          sketching UI ideas in tiny notebooks I always lose.
+        </p>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <span class="section-kicker">02 — Selected work</span>
+        <h2 id="work-title">Things I've built</h2>
+      </div>
+
+      <div class="work-grid">
+        <article class="card reveal" tabindex="0">
+          <div class="card-thumb thumb-a" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Design System</span>
+            <h3>Aurora UI Kit</h3>
+            <p>A 120-component library and token pipeline used across four product teams.</p>
+            <span class="card-link">Case study →</span>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0">
+          <div class="card-thumb thumb-b" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Web App</span>
+            <h3>Ledgerly</h3>
+            <p>Rebuilt a finance dashboard, cutting time-to-insight for users by 38%.</p>
+            <span class="card-link">Case study →</span>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0">
+          <div class="card-thumb thumb-c" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Mobile</span>
+            <h3>Trailmark</h3>
+            <p>An offline-first hiking companion with maps, notes, and trip sharing.</p>
+            <span class="card-link">Case study →</span>
+          </div>
+        </article>
+
+        <article class="card reveal" tabindex="0">
+          <div class="card-thumb thumb-d" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Branding</span>
+            <h3>Fernweh Coffee</h3>
+            <p>Identity, packaging, and a tiny e-commerce site for a local roaster.</p>
+            <span class="card-link">Case study →</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head reveal">
+        <span class="section-kicker">03 — Toolkit</span>
+        <h2 id="skills-title">What I work with</h2>
+      </div>
+      <ul class="skills">
+        <li class="reveal">Figma</li>
+        <li class="reveal">Design Tokens</li>
+        <li class="reveal">HTML &amp; CSS</li>
+        <li class="reveal">JavaScript</li>
+        <li class="reveal">React</li>
+        <li class="reveal">Accessibility</li>
+        <li class="reveal">Prototyping</li>
+        <li class="reveal">User Research</li>
+        <li class="reveal">Motion Design</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card reveal">
+        <h2 id="contact-title">Let's build something good.</h2>
+        <p>Got a project, a question, or just want to say hi? My inbox is open.</p>
+        <a class="btn btn-primary" href="mailto:hello@mayachen.example">hello@mayachen.example</a>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Dribbble">Dribbble</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Maya Chen. Built as a demo.</p>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
